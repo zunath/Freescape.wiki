@@ -4,7 +4,7 @@ This guide will walk you through installing Docker, creating a folder for your s
 
 **Prerequisites**
 
-SQL Server 2017 ([Install Guide](https://github.com/zunath/Freescape_JVM/wiki/Installing-SQL-Server))
+SQL Server 2017 ([Install Guide](https://github.com/zunath/Freescape/wiki/Installing-SQL-Server))
 
 Windows 10 Pro (The "Home" edition will not work!)
 
